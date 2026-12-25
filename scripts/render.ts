@@ -40,7 +40,7 @@ function mux() {
   const list = execFileSync("sh", ["-c", "ls out/part*.mp4"]).toString().trim().split("\n");
   writeFileSync("out/list.txt", list.map((p) => `file '${p.slice(4)}'`).join("\n"));
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", "out/list.txt", "-i", "out/music.wav",
-    "-c:v", "copy", "-af", "volume=-1.5dB", "-c:a", "aac", "-b:a", "192k", "-shortest", "out/zayora-music.mp4"]);
+    "-c:v", "copy", "-af", "volume=-1.5dB", "-c:a", "aac", "-b:a", "192k", "-shortest", "out/result-music.mp4"]);
 }
 
 const [a, b] = process.argv.slice(2);
