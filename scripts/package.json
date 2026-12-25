@@ -1,0 +1,16 @@
+{
+  "name": "music-video-skill",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "tsx render.ts"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.63.0",
+    "tone": "^15.1.22"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.0"
+  }
+}
